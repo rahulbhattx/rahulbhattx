@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Rahul Bhatt
 
-<!--
-**rahulbhattx/rahulbhattx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA (Artificial Intelligence) Student  
+💻 Learning Python, Web Development & AI  
+🚀 Passionate about technology and future innovation  
 
-Here are some ideas to get you started:
+## 🔧 Skills I'm Learning
+- Python
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Basics of AI & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- 📝 Feedback Form (HTML, CSS, JS)
+- 🌐 Basic Websites
+- 🧠 Mini AI Experiments (coming soon)
+
+## 🎯 Goals
+- Become an AI Engineer
+- Work at top MNCs (Google, Amazon)
+- Build real-world projects
+
+## 📫 Connect With Me
+- GitHub: https://github.com/rahulbhattx
+
+⭐ *I believe in consistency over talent.*
+
